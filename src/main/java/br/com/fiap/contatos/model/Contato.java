@@ -6,7 +6,7 @@ import java.time.LocalDate;
 import java.util.Objects;
 
 @Entity
-@Table(name = "tbl_contatos")
+@Table(name = "tabl_contatos")
 public class Contato {
 
     @Id
